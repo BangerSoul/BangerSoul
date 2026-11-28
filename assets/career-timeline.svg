@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" fill="none" role="img" aria-label="Verified Career and Education Timeline 2021 to Present">
+  <defs>
+    <linearGradient id="bgTime" x1="0" y1="0" x2="1200" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="lineTrack" x1="64" y1="74" x2="1136" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#64748B"/>
+      <stop offset="35%" stop-color="#38BDF8"/>
+      <stop offset="70%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="290" rx="16" fill="url(#bgTime)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="38" fill="#94A3B8" font-size="11.5" font-weight="700" letter-spacing="1.4" class="mono">CAREER &amp; EDUCATION TIMELINE // VERIFIED TRACK RECORD (2021 – PRESENT)</text>
+
+  <!-- Timeline rail -->
+  <line x1="64" y1="74" x2="1136" y2="74" stroke="url(#lineTrack)" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Node 1: Vignan University -->
+  <circle cx="155" cy="74" r="8" fill="#0F172A" stroke="#94A3B8" stroke-width="3"/>
+  <text x="52" y="60" fill="#94A3B8" font-size="11" font-weight="700" class="mono">2021 · DEGREE</text>
+  <rect x="32" y="96" width="266" height="168" rx="11" fill="#0D1424" stroke="#334155"/>
+  <text x="48" y="122" fill="#F8FAFC" font-size="14.5" font-weight="700" class="sans">B.Tech (CSE)</text>
+  <text x="48" y="142" fill="#94A3B8" font-size="12" font-weight="600" class="sans">Vignan University</text>
+  <line x1="48" y1="154" x2="282" y2="154" stroke="#1E293B"/>
+  <text x="48" y="176" fill="#CBD5E1" font-size="12" class="sans">• Computer Science &amp; Engineering</text>
+  <text x="48" y="198" fill="#CBD5E1" font-size="12" class="sans">• OS internals, Linux &amp; networking</text>
+  <text x="48" y="220" fill="#CBD5E1" font-size="12" class="sans">• Foundation for ROM &amp; AI systems</text>
+
+  <!-- Node 2: Progressive Infovision -->
+  <circle cx="436" cy="74" r="8" fill="#0F172A" stroke="#38BDF8" stroke-width="3"/>
+  <text x="330" y="60" fill="#38BDF8" font-size="11" font-weight="700" class="mono">JUL 2021 – FEB 2022</text>
+  <rect x="314" y="96" width="268" height="168" rx="11" fill="#0D1424" stroke="#1E3A5F"/>
+  <text x="330" y="122" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Tech Customer Support</text>
+  <text x="330" y="142" fill="#7DD3FC" font-size="12" font-weight="600" class="sans">Progressive Infovision · Vijayawada</text>
+  <line x1="330" y1="154" x2="566" y2="154" stroke="#1E293B"/>
+  <text x="330" y="176" fill="#CBD5E1" font-size="12" class="sans">• 40+ enterprise tickets resolved/day</text>
+  <text x="330" y="198" fill="#CBD5E1" font-size="12" class="sans">• Linux, Windows, M365 &amp; networks</text>
+  <text x="330" y="220" fill="#CBD5E1" font-size="12" class="sans">• Consistent SLA compliance</text>
+
+  <!-- Node 3: Yes Germany -->
+  <circle cx="722" cy="74" r="8" fill="#0F172A" stroke="#F59E0B" stroke-width="3"/>
+  <text x="614" y="60" fill="#FBBF24" font-size="11" font-weight="700" class="mono">MAR 2022 – JUL 2024</text>
+  <rect x="598" y="96" width="272" height="168" rx="11" fill="#0D1424" stroke="#453013"/>
+  <text x="614" y="122" fill="#F8FAFC" font-size="14.5" font-weight="700" class="sans">Inside Sales Executive</text>
+  <text x="614" y="142" fill="#FCD34D" font-size="12" font-weight="600" class="sans">Yes Germany · Hyderabad</text>
+  <line x1="614" y1="154" x2="854" y2="154" stroke="#1E293B"/>
+  <text x="614" y="176" fill="#CBD5E1" font-size="12" class="sans">• 100+ monthly CRM leads managed</text>
+  <text x="614" y="198" fill="#CBD5E1" font-size="12" class="sans">• 20+ enrolments in FY 2023–24</text>
+  <text x="614" y="220" fill="#CBD5E1" font-size="12" class="sans">• Owned full enquiry-to-close cycle</text>
+
+  <!-- Node 4: Diageo India / Prayag -->
+  <circle cx="1018" cy="74" r="9" fill="#10B981" stroke="#A7F3D0" stroke-width="2.5"/>
+  <text x="898" y="60" fill="#34D399" font-size="11" font-weight="700" class="mono">AUG 2024 – PRESENT</text>
+  <rect x="886" y="96" width="282" height="168" rx="11" fill="#0B1922" stroke="#10B981" stroke-opacity="0.65"/>
+  <text x="902" y="122" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Territory Sales Mgr (Diageo)</text>
+  <text x="902" y="142" fill="#6EE7B7" font-size="11.5" font-weight="600" class="sans">Prayag Marketing · Hyderabad</text>
+  <line x1="902" y1="154" x2="1152" y2="154" stroke="#1E3A34"/>
+  <text x="902" y="176" fill="#CBD5E1" font-size="12" class="sans">• 120+ accounts · 20,000+ cases/mo</text>
+  <text x="902" y="198" fill="#CBD5E1" font-size="12" class="sans">• +18% YoY · 105%+ quota · 99% coll.</text>
+  <text x="902" y="220" fill="#CBD5E1" font-size="12" class="sans">• Built DRR &amp; WhatsApp automation</text>
+  <text x="902" y="242" fill="#6EE7B7" font-size="11.5" font-weight="600" class="mono">85% WOD in 15 days · +25% footprint</text>
+</svg>

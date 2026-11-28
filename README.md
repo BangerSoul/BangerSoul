@@ -1,130 +1,144 @@
 <div align="center">
 
-# Hi, I'm BangerSoul 👋
-### Senior Backend & LLM Infrastructure Engineer | Open-Source Contributor
+<img src="./assets/hero-banner.svg" alt="Azmathulla Shaik (@BangerSoul) — AI & Full-Stack Engineer × Android & Linux Systems Engineer" width="100%" />
 
-[![Available for Freelance](https://img.shields.io/badge/Status-Available%20for%20Hire%20%2F%20Contract-2ea44f?style=for-the-badge&logo=github)](https://cal.com/bangersoul)
-[![Book a Call](https://img.shields.io/badge/Schedule-15%20Min%20Architecture%20Teardown-0066FF?style=for-the-badge&logo=google-calendar)](https://cal.com/bangersoul)
-[![Python](https://img.shields.io/badge/Python-3.11%20|%203.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://typescriptlang.org)
-[![FastAPI](https://img.shields.io/badge/FastAPI-Production%20Ready-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
-[![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docker.com)
+<br/><br/>
 
-<p align="center">
-  <b>I build, audit, and scale resilient cloud backends, high-throughput LLM proxy gateways, and custom Model Context Protocol (MCP) integrations.</b><br/>
-  Proven track record contributing high-reliability solutions to enterprise repositories with tens of thousands of stars.
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-iamazmathulla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iamazmathulla)
+[![YouTube](https://img.shields.io/badge/Tech_Made_Easy_India-@BangerSoul-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@BangerSoul)
+[![Book 15m Chat](https://img.shields.io/badge/Book_a_Call-cal.com%2Fbangersoul-10B981?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://cal.com/bangersoul)
+[![Telegram](https://img.shields.io/badge/Telegram-@BangerSoul-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/BangerSoul)
+[![Email](https://img.shields.io/badge/Email-iamshaikhazmathulla%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:iamshaikhazmathulla@outlook.com)
 
-[💼 Available for Contracts](#-freelance--consulting-services) • [🛠️ Case Studies](#-production-open-source-case-studies) • [⚡ Tech Stack](#-core-technical-arsenal) • [📫 Get in Touch](#-hire-me--contact)
-
----
+<sub><b>Target Roles:</b> AI &amp; Full-Stack Engineer &nbsp;|&nbsp; Android / Linux Systems &amp; CI Engineer &nbsp;·&nbsp; <b>B.Tech CSE (Vignan University, 2021)</b> &nbsp;·&nbsp; <b>Languages:</b> English · Hindi · Telugu</sub>
 
 </div>
-
-## 🚀 Verified Open-Source Case Studies
-
-I believe code speaks louder than buzzwords. Here are real-world architectural and resilience contributions deployed to production open-source engines:
-
-### 1. 🛡️ High-Throughput Connection Leak Fix in LiteLLM
-* **Project**: [`BerriAI/litellm`](https://github.com/BerriAI/litellm) (25,000+ ⭐ — Enterprise LLM Proxy Gateway)
-* **Pull Request**: [`#43888` — `fix(transport): dispose unclosed aiohttp ClientSession on transport __del__`](https://github.com/BerriAI/litellm/pull/43888)
-* **The Problem**: High-concurrency client session eviction left underlying `aiohttp.ClientSession` instances open without deterministic cleanup. In production clusters routing millions of tokens, unclosed sessions generated runtime resource leak warnings and risked socket exhaustion under heavy cache turnover.
-* **The Solution**: Engineered safe asynchronous event-loop inspection and deterministic session disposal on transport cleanup. Enforced strict lint budgets (`BLE001`/`S110` compliance), eliminated non-deterministic sleeps with deadline polling, and structured full regression coverage in the mapped unit test suite.
-* **Outcome**: **40+ CI checks 100% green**, verified zero connection leaks across continuous proxy load tests.
-
----
-
-### 2. ⚡ Keyset Pagination & Tombstone Crash Guard in Omi AI Wearables
-* **Project**: [`BasedHardware/omi`](https://github.com/BasedHardware/omi) (20,000+ ⭐ — Open-Source AI Wearable & Ecosystem)
-* **Pull Request**: [`#20016` — `fix(backend): validate inputs, clamp pagination boundaries, and guard keyset tombstones in mcp_conversation_pages`](https://github.com/BasedHardware/omi/pull/20016)
-* **The Problem**: In hosted Model Context Protocol (MCP) conversation card streams, encountering soft-deleted tombstones or corrupted documents lacking `created_at` timestamps caused cursor position corruption (`last_position = (None, doc.id)`). The subsequent iteration threw an unhandled `ValueError`, crashing caller endpoints with silent 500 errors instead of advancing pagination. Furthermore, negative limits/offsets bypassed boundaries straight into Firestore.
-* **The Solution**: Implemented non-destructive keyset cursor caching, boundary clamping on query limits/offsets, fast-return logic for inverted date ranges, path traversal sanitization, and 18 hermetic unit tests.
-* **Outcome**: **18/18 hermetic tests passing**, zero 500 crashes during MCP cursor pagination, official bounty proposal submitted.
-
----
-
-### 3. 💰 Finops Ledger Resilience & Path Traversal Guard in Omi
-* **Project**: [`BasedHardware/omi`](https://github.com/BasedHardware/omi) (20,000+ ⭐ — Open-Source AI Wearable & Ecosystem)
-* **Pull Request**: [`#20020` — `fix(backend): clamp non-negative costs, sanitize date paths, and harden llm_gateway_accounting`](https://github.com/BasedHardware/omi/pull/20020)
-* **The Problem**: In LLM gateway event accounting, negative cost values could decrement the organization's finops cost rollups via `firestore.Increment(-X)`, while float USD estimates were dropped to 0 due to rigid `int` type checks. Furthermore, date strings containing slashes (`/` or `\`) caused accidental Firestore subcollection injection in `llm_gateway_user_days`, and unhandled plan resolution exceptions risked dropping valid billing attempt records.
-* **The Solution**: Engineered non-negative cost clamping, safe float/numeric string parsing with boolean rejection, path separator sanitization on date strings and attempt IDs, and fail-open exception boundaries on usage plan resolution.
-* **Outcome**: **15/15 hermetic tests passing in 0.82s**, 4/4 PR preflight checks passed, finops ledger integrity and single-collection index guarantees verified.
-
----
-
-### 4. 🔐 MCP Token Cache & Base Key Protection in Omi
-* **Project**: [`BasedHardware/omi`](https://github.com/BasedHardware/omi) (20,000+ ⭐ — Open-Source AI Wearable & Ecosystem)
-* **Pull Request**: [`#20023` — `fix(backend): validate identities, clamp index TTLs, and protect prefix keys in mcp_token_cache`](https://github.com/BasedHardware/omi/pull/20023)
-* **The Problem**: In hosted Model Context Protocol (MCP) OAuth token caching, missing fields in client identities caused unhandled `KeyError` crashes during valid session caching, while non-positive index TTLs caused Redis to immediately purge grant token indices. During grant revocation, empty/blank decoded token hashes produced the base prefix key `mcp:oauth:at:`, inadvertently wiping the base key namespace in Redis.
-* **The Solution**: Validated complete identity payload schemas, clamped grant index TTLs to positive values, guarded multi-token revocation against base key deletion, handled un-serializable payloads in HMAC integrity envelopes, and structured 41 hermetic unit tests.
-* **Outcome**: **41/41 unit tests passing in 2.20s**, zero unhandled `KeyError` crashes on MCP OAuth caching, Redis base prefix keys protected from accidental revocation wipes.
-
----
-
-## 💼 Freelance & Consulting Services
-
-Available for freelance contracts, fractional engineering, and scoped sprints:
-
-| Service | What I Deliver | Typical Engagement |
-| :--- | :--- | :--- |
-| **LLM Gateway & Proxy Architecture** | Custom routing, fallback cascades (Claude → Gemini → DeepSeek → Local Ollama), semantic caching, strict rate-limiting, and budget ratchets via LiteLLM / custom gateways. | 1–3 Week Sprint |
-| **Custom MCP Server Development** | High-performance Model Context Protocol (MCP) tools, resources, and SSE streaming connectors for your proprietary APIs, databases, and internal workflows. | 3–10 Days |
-| **Backend Resilience & API Hardening** | Concurrency contention mitigation, Firestore/PostgreSQL query optimization, Redis rate-limiting (Lua scripts), and eliminating unhandled 500 edge cases in Python/TypeScript. | Architecture Audit or Sprint |
-| **Zero-Downtime Migration & CI/CD** | Automated pre-flight validation gates, Ruff/ESLint strict budgets, hermetic unit testing, and containerized Cloud Run / Docker pipelines. | Retainer or Project |
-
----
-
-## ⚡ Core Technical Arsenal
-
-- **Languages**: Python (3.10–3.14), TypeScript, JavaScript, SQL, Bash.
-- **Frameworks & Gateways**: FastAPI, LiteLLM, Express, Node.js, Next.js, Starlette, Pydantic (v2).
-- **Databases & Caching**: Google Cloud Firestore, PostgreSQL, Redis (Pub/Sub & Lua scripting), Pinecone (Vector RAG).
-- **Architecture & Protocols**: Model Context Protocol (MCP), SSE (Server-Sent Events), WebSockets, REST, gRPC, OAuth2 / OIDC.
-- **Testing & Quality Assurance**: Pytest (Hermetic fakes & transactions), Vitest, Black, Ruff, ESLint, Playwright.
-- **DevOps & Cloud**: Docker, Kubernetes, Google Cloud Run, GitHub Actions CI/CD workflows.
-
----
-
-## 🤝 Engagement Models
-
-```
-┌───────────────────────────────────────────────┐
-│              ENGAGEMENT MODELS                │
-├───────────────────────────────────────────────┤
-│  ⚡ Milestone Sprint:  $1,500 – $3,500 / task │
-│  🛡️ Fractional Monthly: $2,500 – $6,000 / mo  │
-│  🔍 Architecture Audit: $80 – $120 / hr       │
-└───────────────────────────────────────────────┘
-```
-
----
-
-## 🚀 How to Work Together & Book a Sprint
-
-Looking to eliminate connection leaks, build custom Model Context Protocol (MCP) tools, or harden your LLM gateway before the next scaling milestone?
-
-### The 3-Step Sprint Onboarding Process:
-1. **Step 1: 15-Minute Architecture Teardown (Free)**
-   - We audit your current LLM routing, latency bottlenecks, or MCP data requirements.
-   - 📅 **[Schedule a 15-Minute Teardown on Cal.com](https://cal.com/bangersoul)**
-2. **Step 2: Scoped 5-Day Milestone Sprint ($1,500 – $3,500)**
-   - Transparent, flat-rate pricing. Zero open-ended hourly billing.
-   - 50% upfront deposit, 50% upon clean pull request merge and test verification.
-3. **Step 3: Verification & Zero-Downtime Handoff**
-   - 100% hermetic unit test suites, zero CI/CD lint violations, and complete architectural documentation.
-
----
-
-## 📫 Direct Contact & Availability
-
-- **Booking**: [cal.com/bangersoul](https://cal.com/bangersoul)
-- **GitHub**: [@BangerSoul](https://github.com/BangerSoul)
-- **Email**: `contact@bangersoul.dev` (or via GitHub profile discussions)
-- **Timezone Overlap**: Flexible overlap with US (PST/EST) and Europe (CET/GMT)
-- **Communication**: Async-first, high-cadence PR deliverables with verifiable test proof
 
 ---
 
 <div align="center">
-  <sub>Built with engineering rigor and zero-tolerance for silent failures.</sub>
+  <img src="./assets/dual-domain-map.svg" alt="Dual-Track Engineering & Commercial Rigor Architecture" width="100%" />
+</div>
+
+## Why Recruiters & Engineering Teams Hire Me
+
+Most engineers build inside abstract sandboxes; I bridge **low-level OS/CI systems** and **user-facing AI products** with **5+ years across enterprise IT support, B2B/FMCG sales, and field operations**:
+
+- **Systems to Silicon:** I port **LineageOS 21.0 (Android 14)**, Linux **6.6.82 GKI 2.0** boot pipelines, **Boot v4 / AVB 2.0** partition chains, and **TWRP / OrangeFox** recoveries from source — and shrink CI feedback loops (`~60 min → 13m 47s` via Namespace cloud runners).
+- **Voice AI & Full-Stack Shipping:** I build practical software for real users — from a voice-first Hinglish/Devanagari kirana counter assistant (`60/60` exact-match eval) to autonomous multi-site scrapers and stdlib-first local LLM agent runtimes.
+- **Commercial Execution Under Quota:** Managing **120+ retail accounts** (`20,000+ cases/month`, `+18% YoY`, `99%` collections) taught me to spot operational friction fast — which is why I wrote Python automation to replace manual FMCG DRR pacing & WhatsApp ledgers.
+
+---
+
+## Featured Engineering Work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>1. <a href="https://github.com/BangerSoul/vyaparvani">VyaparVani</a> &nbsp;<sub><code>Voice AI · Full-Stack</code></sub></h3>
+      <p><b>Voice-first Hinglish &amp; Devanagari kirana POS, signed khata, and stock assistant</b> built for Indian neighborhood stores (<i>Scaler × Wispr Flow Round 2</i>).</p>
+      <ul>
+        <li><b>Stack:</b> Next.js 15, TypeScript 5.8, Whisper ASR, OpenAI <code>gpt-4o-mini</code> + Zod, zero-key Demo parser, Docker</li>
+        <li><b>Verification:</b> <b>60/60 exact-match</b> golden eval &amp; GitHub Actions CI</li>
+        <li><b>Live:</b> <a href="https://vyaparvani-iota.vercel.app">vyaparvani-iota.vercel.app</a></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>2. <a href="https://github.com/BangerSoul/android_device_lenovo_poplar">Lenovo Tab (TB311FU / poplar) Bringup</a> &nbsp;<sub><code>Android · CI</code></sub></h3>
+      <p><b>LineageOS 21.0 device/kernel trees &amp; multi-variant recovery CI</b> for MediaTek MT6768 (<code>tb8786p1_64_k66</code>).</p>
+      <ul>
+        <li><b>Systems:</b> Boot Header v4, AVB 2.0 LK <code>0xDE3000</code> invariant, Virtual A/B, EROFS + F2FS, TWRP / OrangeFox / AOSP <code>vendor_boot</code></li>
+        <li><b>Output:</b> Published <b>852 MB</b> OTA zip + verified partition set; unified CI pipelines across <a href="https://github.com/BangerSoul/android_kernel_lenovo_poplar">kernel</a> &amp; <a href="https://github.com/BangerSoul/local_manifests_poplar">manifests</a></li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>3. <a href="https://github.com/BangerSoul/EmberbirdOS">EmberbirdOS</a> &amp; <a href="https://github.com/BangerSoul/Emberbird">Emberbird</a> &nbsp;<sub><code>Virtualization · QEMU</code></sub></h3>
+      <p><b>Open-source Windows Subsystem for Android</b> — running Android-x86_64 inside a QEMU + WHPX VM with native desktop windows.</p>
+      <ul>
+        <li><b>Architecture:</b> Pinned <b>1,183-project</b> guest manifest lock, automated PowerShell launcher regression suite, daily provenance CI</li>
+        <li><b>Adoption:</b> <code>Apache-2.0</code> (<code>EmberbirdOS</code>) &amp; <code>AGPL-3.0</code> (<code>Emberbird</code>, 14 workflows, 9 releases)</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>4. <a href="https://github.com/BangerSoul/JobHunterAI">JobHunterAI</a> &amp; <a href="https://github.com/BangerSoul/azmath-agent">Agent Tooling</a> &nbsp;<sub><code>AI Agents · Python</code></sub></h3>
+      <p><b>Autonomous career automation &amp; modular local AI runtimes</b> designed for deterministic validation and zero bloat.</p>
+      <ul>
+        <li><b>JobHunterAI (MIT):</b> 9-site Playwright scraper, Groq AI ATS scorer, FastAPI backend &amp; Streamlit dashboard</li>
+        <li><b><a href="https://github.com/BangerSoul/AI-Skills-Registry">AI-Skills-Registry</a> &amp; <a href="https://github.com/BangerSoul/azmath-agent">azmath-agent</a>:</b> JSON Schema Draft-07 MCP registry (<code>43/43</code> tests passing) + stdlib local Ollama agent</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More Projects &amp; Field Automation</b> — <i>FMCG Sales Automation, Aether OS, Email-Bot, Aivance</i></summary>
+
+| Repository | Purpose | Core Stack |
+| :--- | :--- | :--- |
+| [**whatsapp-mtd-sales-automation**](https://github.com/BangerSoul/whatsapp-mtd-sales-automation) | FMCG & Alco-Bev territory pacing, dynamic DRR calculations, and WhatsApp route-to-market ledger dispatching | Python · TypeScript · Shell |
+| [**TB311FU**](https://github.com/BangerSoul/TB311FU) | Hardware research hub, bootloader unlock tooling, brick recovery docs & E2E verification scripts | Python · PowerShell · Fastboot |
+| [**aether-os**](https://github.com/BangerSoul/aether-os) | Local AI desktop workspace integrating Ollama, DeepSeek-R1, Qwen2.5, Whisper, Piper & ChromaDB | Python · React Three.js |
+| [**Email-Bot**](https://github.com/BangerSoul/Email-Bot) | Privacy-first terminal UI to scan, triage, and manage mailboxes via deterministic rules (`MIT`) | Python |
+| [**Aivance**](https://github.com/BangerSoul/Aivance) | Android AI career toolkit mobile client | Kotlin · Android SDK |
+
+</details>
+
+---
+
+## Verified Open-Source Contributions
+
+| Upstream Repository | Pull Request | Status | Focus |
+| :--- | :--- | :---: | :--- |
+| [**Morsmalleo/AhMyth-Google-Play-Service-Client**](https://github.com/Morsmalleo/AhMyth-Google-Play-Service-Client/pull/1) | `#1` — Modernize Build System and Enhance Persistence | **Merged** | Android client build modernization & persistence |
+| [**waydroid/waydroid**](https://github.com/waydroid/waydroid/pull/2393) | `#2393` — Support Android 13–16 / LineageOS 20–23 vendor detection (+ `#2392`, `#2388`) | **Open** | Containerized Android runtime & tooling hardening |
+| [**BasedHardware/omi**](https://github.com/BasedHardware/omi/pull/20023) | `#20023` — Identity validation, TTL clamping & Redis base key guard in `mcp_token_cache` | **Open** | MCP OAuth token cache safety & unit tests |
+
+---
+
+<div align="center">
+  <img src="./assets/career-timeline.svg" alt="Verified Career & Education Timeline (2021 – Present)" width="100%" />
+</div>
+
+<details>
+<summary><b>Detailed Work History, Key Achievements &amp; Education (from CV)</b></summary>
+
+### Professional Experience
+- **Territory Sales Manager (TSM) – Diageo India** · *Prayag Marketing Services Pvt Ltd, Hyderabad* (`Aug 2024 – Present`)
+  - Lead route-to-market (RTM) strategy, distributor operations, and tertiary sales across **120+ retail accounts** (`+18% YoY` volume growth, `99%` collection efficiency).
+  - Consistently hit **105%+ monthly quotas** (`20,000+ cases/month`) across Diageo’s prestige/premium portfolio, expanded network footprint by **25%**, achieved **85% Weighted Outlet Distribution (WOD)** within 15 days of launch, and maintained **90%+ retailer retention** & **95%+ scheme compliance**.
+- **Inside Sales Executive** · *Yes Germany Education Consultancy Services Pvt Ltd, Hyderabad* (`Mar 2022 – Jul 2024`)
+  - Managed **100+ monthly inbound/outbound leads** in CRM, closed 3 admissions within the first 20 days, and converted **20+ high-value enrolments** in FY 2023–24.
+- **Technical Customer Support Executive** · *Progressive Infovision Pvt Ltd, Vijayawada* (`Jul 2021 – Feb 2022`)
+  - Resolved **40+ enterprise technical support tickets daily** against SLA targets across **Windows, Linux, Microsoft 365, and networking** environments.
+
+### Education & Languages
+- **B.Tech in Computer Science & Engineering (CSE)** — *Vignan University* (`2021`) · Intermediate (*Sri Chaitanya*, `2017`) · SSC (*V.J.P.S*, `2015`)
+- **Languages:** English · Hindi · Telugu
+
+</details>
+
+---
+
+## Core Technical Stack
+
+| Domain | Technologies & Tooling |
+| :--- | :--- |
+| **Systems, Android & Virtualization** | LineageOS 21.0, AOSP / Soong, TWRP & OrangeFox, Linux Kernel (6.6 GKI 2.0), Boot Header v4, AVB 2.0, QEMU + WHPX, Waydroid, Debian/Ubuntu |
+| **AI, Backend & Full-Stack** | Python (FastAPI, Asyncio, Playwright, Streamlit), TypeScript, Next.js 15, Whisper ASR, OpenAI / Groq / Ollama, Model Context Protocol (MCP), Zod, SQLite/Postgres |
+| **CI/CD, Tooling & Infra** | GitHub Actions, Namespace Cloud Runners, Docker, Git LFS, Shell / Bash, PowerShell, Ruff / Actionlint / ShellCheck |
+| **Operations & Support** | Enterprise Windows/Linux Troubleshooting, Networking, Microsoft 365, CRM Pipelines, Route-to-Market Analytics & Excel Reporting |
+
+---
+
+<div align="center">
+  <img src="./assets/telemetry-hobbies.svg" alt="/proc/interests_and_hobbies — ROM porting, Linux customization, AI agents, Tech Made Easy India, Exploring, Badminton, Series & Documentaries" width="100%" />
+</div>
+
+---
+
+<div align="center">
+  <b>Open to remote &amp; global roles in AI / Full-Stack Engineering and Android / Linux Systems &amp; CI Engineering.</b><br/>
+  <sub>Reach out via <a href="https://www.linkedin.com/in/iamazmathulla">LinkedIn</a>, <a href="mailto:iamshaikhazmathulla@outlook.com">Email</a>, <a href="https://t.me/BangerSoul">Telegram</a>, or <a href="https://cal.com/bangersoul">Cal.com</a> · Tutorials on <a href="https://youtube.com/@BangerSoul">Tech Made Easy India</a></sub>
 </div>
