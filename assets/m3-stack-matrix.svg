@@ -17,7 +17,7 @@
     <rect x="168" y="110" width="116" height="26" rx="13" fill="#0F3528"/><text x="183" y="127" fill="#A7F3D0" font-size="11" font-weight="700" class="mono">TWRP · OFox</text>
     <rect x="44" y="144" width="116" height="26" rx="13" fill="#0F3528"/><text x="57" y="161" fill="#A7F3D0" font-size="11" font-weight="700" class="mono">Boot v4 · AVB</text>
     <rect x="168" y="144" width="116" height="26" rx="13" fill="#0F3528"/><text x="182" y="161" fill="#A7F3D0" font-size="11" font-weight="700" class="mono">QEMU · WHPX</text>
-    <rect x="44" y="178" width="240" height="24" rx="12" fill="#122B22"/><text x="64" y="194" fill="#7CF5B8" font-size="11" class="mono">Linux 6.6 GKI · Waydroid · Debian</text>
+    <rect x="44" y="178" width="240" height="24" rx="12" fill="#122B22"/><text x="164" y="194" fill="#7CF5B8" font-size="10" text-anchor="middle" class="mono">Linux 6.6 GKI · Waydroid · Debian</text>
 
     <!-- Col 2: AI & Full-Stack -->
     <rect x="318" y="56" width="274" height="158" rx="22" fill="#211B2E" stroke="#D0BCFF" stroke-opacity="0.3"/>
@@ -28,7 +28,7 @@
     <rect x="458" y="110" width="116" height="26" rx="13" fill="#32264D"/><text x="475" y="127" fill="#EADDFF" font-size="11" font-weight="700" class="mono">TypeScript</text>
     <rect x="334" y="144" width="116" height="26" rx="13" fill="#32264D"/><text x="350" y="161" fill="#EADDFF" font-size="11" font-weight="700" class="mono">Python / API</text>
     <rect x="458" y="144" width="116" height="26" rx="13" fill="#32264D"/><text x="475" y="161" fill="#EADDFF" font-size="11" font-weight="700" class="mono">Whisper ASR</text>
-    <rect x="334" y="178" width="240" height="24" rx="12" fill="#291F3D"/><text x="356" y="194" fill="#D0BCFF" font-size="11" class="mono">MCP · Groq · Ollama · Playwright</text>
+    <rect x="334" y="178" width="240" height="24" rx="12" fill="#291F3D"/><text x="454" y="194" fill="#D0BCFF" font-size="10" text-anchor="middle" class="mono">MCP · Groq · Ollama · Playwright</text>
 
     <!-- Col 3: CI/CD & Infra -->
     <rect x="608" y="56" width="274" height="158" rx="22" fill="#16212E" stroke="#80D8FF" stroke-opacity="0.3"/>
@@ -39,7 +39,7 @@
     <rect x="750" y="110" width="114" height="26" rx="13" fill="#1C3144"/><text x="768" y="127" fill="#B8E8FC" font-size="11" font-weight="700" class="mono">Namespace</text>
     <rect x="624" y="144" width="118" height="26" rx="13" fill="#1C3144"/><text x="648" y="161" fill="#B8E8FC" font-size="11" font-weight="700" class="mono">Docker</text>
     <rect x="750" y="144" width="114" height="26" rx="13" fill="#1C3144"/><text x="768" y="161" fill="#B8E8FC" font-size="11" font-weight="700" class="mono">Git LFS</text>
-    <rect x="624" y="178" width="240" height="24" rx="12" fill="#1A2938"/><text x="645" y="194" fill="#80D8FF" font-size="11" class="mono">Bash · PowerShell · Ruff · CI</text>
+    <rect x="624" y="178" width="240" height="24" rx="12" fill="#1A2938"/><text x="744" y="194" fill="#80D8FF" font-size="10" text-anchor="middle" class="mono">Bash · PowerShell · Ruff · CI</text>
 
     <!-- Col 4: Enterprise IT & Ops -->
     <rect x="898" y="56" width="274" height="158" rx="22" fill="#271D18" stroke="#FFB784" stroke-opacity="0.3"/>
@@ -50,5 +50,5 @@
     <rect x="1040" y="110" width="114" height="26" rx="13" fill="#3D2618"/><text x="1062" y="127" fill="#FFDCC4" font-size="11" font-weight="700" class="mono">M365 · Net</text>
     <rect x="914" y="144" width="118" height="26" rx="13" fill="#3D2618"/><text x="930" y="161" fill="#FFDCC4" font-size="11" font-weight="700" class="mono">RTM / B2B</text>
     <rect x="1040" y="144" width="114" height="26" rx="13" fill="#3D2618"/><text x="1057" y="161" fill="#FFDCC4" font-size="11" font-weight="700" class="mono">CRM / DRR</text>
-    <rect x="914" y="178" width="240" height="24" rx="12" fill="#332116"/><text x="930" y="194" fill="#FFB784" font-size="11" class="mono">40+ SLA Tickets/d · 120+ Accts</text>
+    <rect x="914" y="178" width="240" height="24" rx="12" fill="#332116"/><text x="1034" y="194" fill="#FFB784" font-size="10" text-anchor="middle" class="mono">40+ SLA Tickets/d · 120+ Accts</text>
 </svg>

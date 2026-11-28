@@ -18,7 +18,7 @@
     <text x="46" y="193" fill="#D1EAE0" font-size="12.5" class="sans">• 105%+ monthly quota · 99% collections · 85% WOD</text>
     <text x="46" y="214" fill="#D1EAE0" font-size="12.5" class="sans">• Automated DRR &amp; WhatsApp RTM ledgers in Python</text>
     <rect x="46" y="228" width="404" height="28" rx="14" fill="#0F3528"/>
-    <text x="64" y="246" fill="#A7F3D0" font-size="11.5" font-weight="700" class="mono">+25% network footprint · 90%+ retailer retention</text>
+    <text x="248" y="246" fill="#A7F3D0" font-size="11" font-weight="700" text-anchor="middle" class="mono">+25% network footprint · 90%+ retailer retention</text>
 
     <!-- Card 2: Inside Sales -->
     <rect x="484" y="54" width="246" height="218" rx="24" fill="#221B17" stroke="#FFB784" stroke-opacity="0.35"/>
@@ -29,8 +29,8 @@
     <text x="502" y="170" fill="#E6D5CC" font-size="12" class="sans">• 100+ monthly CRM leads</text>
     <text x="502" y="192" fill="#E6D5CC" font-size="12" class="sans">• 20+ enrolments FY 23–24</text>
     <text x="502" y="214" fill="#E6D5CC" font-size="12" class="sans">• 3 closes in first 20 days</text>
-    <rect x="502" y="232" width="210" height="24" rx="12" fill="#3B2111"/>
-    <text x="520" y="248" fill="#FFDCC4" font-size="11" font-weight="600" class="mono">Full-cycle consultative sales</text>
+    <rect x="500" y="232" width="214" height="24" rx="12" fill="#3B2111"/>
+    <text x="607" y="248" fill="#FFDCC4" font-size="10" font-weight="600" text-anchor="middle" class="mono">Full-cycle consultative sales</text>
 
     <!-- Card 3: Tech Support -->
     <rect x="746" y="54" width="246" height="218" rx="24" fill="#17202D" stroke="#80D8FF" stroke-opacity="0.35"/>
@@ -41,8 +41,8 @@
     <text x="764" y="170" fill="#D1E4EE" font-size="12" class="sans">• 40+ daily SLA tickets</text>
     <text x="764" y="192" fill="#D1E4EE" font-size="12" class="sans">• Linux &amp; Windows systems</text>
     <text x="764" y="214" fill="#D1E4EE" font-size="12" class="sans">• Microsoft 365 &amp; Networks</text>
-    <rect x="764" y="232" width="210" height="24" rx="12" fill="#193042"/>
-    <text x="780" y="248" fill="#B8E8FC" font-size="11" font-weight="600" class="mono">Enterprise SLA resolution</text>
+    <rect x="762" y="232" width="214" height="24" rx="12" fill="#193042"/>
+    <text x="869" y="248" fill="#B8E8FC" font-size="10.5" font-weight="600" text-anchor="middle" class="mono">Enterprise SLA resolution</text>
 
     <!-- Card 4: Education -->
     <rect x="1008" y="54" width="164" height="218" rx="24" fill="#211C2D" stroke="#D0BCFF" stroke-opacity="0.35"/>
@@ -53,5 +53,5 @@
     <text x="1024" y="176" fill="#D5CEE3" font-size="11.5" class="sans">OS, Networks</text>
     <text x="1024" y="195" fill="#D5CEE3" font-size="11.5" class="sans">&amp; Systems Eng.</text>
     <rect x="1024" y="226" width="132" height="28" rx="14" fill="#32264D"/>
-    <text x="1037" y="244" fill="#EADDFF" font-size="11" font-weight="700" class="mono">EN · HI · TE</text>
+    <text x="1090" y="244" fill="#EADDFF" font-size="11" font-weight="700" text-anchor="middle" class="mono">EN · HI · TE</text>
 </svg>

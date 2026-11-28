@@ -13,18 +13,18 @@
 
     <!-- PR 1: Merged -->
     <rect x="48" y="72" width="522" height="46" rx="15" fill="#182A24"/>
-    <rect x="60" y="83" width="76" height="24" rx="12" fill="#0A4F38"/><text x="72" y="99" fill="#A7F3D0" font-size="11" font-weight="700" class="mono">MERGED</text>
-    <text x="148" y="99" fill="#FFFFFF" font-size="13" font-weight="700" class="sans">Morsmalleo/AhMyth-Client #1 · Build &amp; Persistence</text>
+    <rect x="60" y="83" width="70" height="24" rx="12" fill="#0A4F38"/><text x="95" y="99" fill="#A7F3D0" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">MERGED</text>
+    <text x="142" y="99" fill="#FFFFFF" font-size="12" font-weight="700" class="sans">Morsmalleo/AhMyth-Client #1 · Build &amp; Persistence</text>
 
     <!-- PR 2: Waydroid -->
     <rect x="48" y="126" width="522" height="46" rx="15" fill="#1A2533"/>
-    <rect x="60" y="137" width="76" height="24" rx="12" fill="#004D6B"/><text x="78" y="153" fill="#B8E8FC" font-size="11" font-weight="700" class="mono">OPEN</text>
-    <text x="148" y="153" fill="#FFFFFF" font-size="13" font-weight="700" class="sans">waydroid/waydroid #2393/#2392/#2388 · Android 13–16</text>
+    <rect x="60" y="137" width="70" height="24" rx="12" fill="#004D6B"/><text x="95" y="153" fill="#B8E8FC" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">OPEN</text>
+    <text x="142" y="153" fill="#FFFFFF" font-size="12" font-weight="700" class="sans">waydroid/waydroid #2393/#2392/#2388 · Android 13–16</text>
 
     <!-- PR 3: Omi + Creator -->
     <rect x="48" y="180" width="522" height="46" rx="15" fill="#252034"/>
-    <rect x="60" y="191" width="76" height="24" rx="12" fill="#4F378B"/><text x="78" y="207" fill="#EADDFF" font-size="11" font-weight="700" class="mono">OPEN</text>
-    <text x="148" y="207" fill="#FFFFFF" font-size="13" font-weight="700" class="sans">BasedHardware/omi #20023 · MCP Token Cache Safety</text>
+    <rect x="60" y="191" width="70" height="24" rx="12" fill="#4F378B"/><text x="95" y="207" fill="#EADDFF" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">OPEN</text>
+    <text x="142" y="207" fill="#FFFFFF" font-size="12" font-weight="700" class="sans">BasedHardware/omi #20023 · MCP Token Cache Safety</text>
 
     <text x="50" y="251" fill="#F28B82" font-size="12.5" font-weight="700" class="sans">▶  Tech Made Easy India (@BangerSoul)</text>
     <text x="322" y="251" fill="#A9A1B8" font-size="12" class="sans">·  Fastboot, ROMs &amp; Tutorials</text>
