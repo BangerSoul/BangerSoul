@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="300" viewBox="0 0 588 300" fill="none" role="img" aria-label="VyaparVani Voice AI Assistant">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="588" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#221928"/>
+      <stop offset="55%" stop-color="#1D1623"/>
+      <stop offset="100%" stop-color="#16131E"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Segoe UI', system-ui, sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', ui-monospace, monospace; }
+    </style>
+  </defs>
+  <rect width="588" height="300" rx="28" fill="url(#bg1)"/>
+
+  <!-- Stylized Voice AI Waveform Graphic (Top Right) -->
+  <rect x="424" y="28" width="136" height="84" rx="22" fill="#2B2130" stroke="#FFB784" stroke-opacity="0.35"/>
+  <rect x="444" y="60" width="6" height="22" rx="3" fill="#FFB784"/>
+  <rect x="456" y="48" width="6" height="46" rx="3" fill="#FDE68A"/>
+  <rect x="468" y="54" width="6" height="34" rx="3" fill="#FFB784"/>
+  <rect x="480" y="42" width="6" height="58" rx="3" fill="#D0BCFF"/>
+  <rect x="492" y="52" width="6" height="38" rx="3" fill="#FFB784"/>
+  <rect x="504" y="46" width="6" height="50" rx="3" fill="#7CF5B8"/>
+  <rect x="516" y="58" width="6" height="26" rx="3" fill="#FFB784"/>
+  <rect x="528" y="64" width="6" height="14" rx="3" fill="#FDE68A"/>
+
+  <!-- Top Badge -->
+  <rect x="28" y="28" width="236" height="28" rx="14" fill="#3B2416" stroke="#FFB784" stroke-opacity="0.4"/>
+  <circle cx="45" cy="42" r="4" fill="#FFB784"/>
+  <text x="58" y="46" fill="#FFDCC4" font-size="11" font-weight="700" class="mono">SCALER × WISPR FLOW · LIVE</text>
+
+  <!-- Title & Copy -->
+  <text x="28" y="94" fill="#FFFFFF" font-size="28" font-weight="800" class="sans">VyaparVani</text>
+  <text x="28" y="124" fill="#E6D7C3" font-size="13.5" font-weight="600" class="sans">Voice-first Hinglish &amp; Devanagari kirana POS</text>
+  <text x="28" y="144" fill="#A69BA8" font-size="12.5" class="sans">Turns spoken shop orders into signed khata ledgers,</text>
+  <text x="28" y="162" fill="#A69BA8" font-size="12.5" class="sans">stock updates &amp; 1-tap WhatsApp slips with 0-key demo.</text>
+
+  <!-- M3 Stat Highlight Bar -->
+  <rect x="28" y="182" width="532" height="46" rx="16" fill="#261F2C" stroke="#42354A" stroke-width="1.2"/>
+  <text x="46" y="210" fill="#FFDCC4" font-size="15" font-weight="800" class="sans">60 / 60 Exact-Match</text>
+  <text x="220" y="210" fill="#A69BA8" font-size="12.5" class="sans">Golden Eval  ·  Live @ vyaparvani-iota.vercel.app</text>
+
+  <!-- M3 Stack Chips -->
+  <rect x="28" y="246" width="102" height="28" rx="14" fill="#32293A"/>
+  <text x="45" y="264" fill="#EADDFF" font-size="11.5" font-weight="700" class="mono">Next.js 15</text>
+
+  <rect x="138" y="246" width="104" height="28" rx="14" fill="#32293A"/>
+  <text x="155" y="264" fill="#EADDFF" font-size="11.5" font-weight="700" class="mono">TypeScript</text>
+
+  <rect x="250" y="246" width="110" height="28" rx="14" fill="#3B2416"/>
+  <text x="266" y="264" fill="#FFDCC4" font-size="11.5" font-weight="700" class="mono">Whisper ASR</text>
+
+  <rect x="368" y="246" width="82" height="28" rx="14" fill="#1F2E28"/>
+  <text x="386" y="264" fill="#A7F3D0" font-size="11.5" font-weight="700" class="mono">Docker</text>
+
+  <text x="546" y="265" fill="#FFB784" font-size="18" font-weight="800" class="sans">↗</text>
+  <rect x="1" y="1" width="586" height="298" rx="27" stroke="#362C3D" stroke-width="1.5"/>
+</svg>

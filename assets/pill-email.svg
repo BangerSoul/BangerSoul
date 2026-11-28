@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="44" viewBox="0 0 170 44" fill="none" role="img" aria-label="Email Outlook">
+  <rect x="1" y="1" width="168" height="42" rx="21" fill="#1C2A24" stroke="#7CF5B8" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="13" y="13" width="22" height="18" rx="5" fill="#10B981"/>
+  <path d="M15 15.5 L24 22.5 L33 15.5" stroke="#052E20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="44" y="26.5" fill="#D1FAE5" font-family="'DejaVu Sans', sans-serif" font-size="13.5" font-weight="700">Email Direct</text>
+</svg>

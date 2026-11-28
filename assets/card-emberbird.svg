@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="280" viewBox="0 0 588 280" fill="none" role="img" aria-label="EmberbirdOS QEMU WHPX Android VM">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="588" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#142032"/>
+      <stop offset="55%" stop-color="#131B29"/>
+      <stop offset="100%" stop-color="#161724"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Segoe UI', system-ui, sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', ui-monospace, monospace; }
+    </style>
+  </defs>
+  <rect width="588" height="280" rx="28" fill="url(#bg3)"/>
+
+  <!-- Windowed VM Illustration -->
+  <rect x="444" y="28" width="116" height="76" rx="16" fill="#1A2638" stroke="#80D8FF" stroke-opacity="0.45"/>
+  <circle cx="462" cy="43" r="3" fill="#F28B82"/>
+  <circle cx="473" cy="43" r="3" fill="#FDD663"/>
+  <circle cx="484" cy="43" r="3" fill="#81C995"/>
+  <rect x="458" y="54" width="42" height="36" rx="7" fill="#23374F" stroke="#80D8FF" stroke-opacity="0.45"/>
+  <rect x="506" y="54" width="40" height="36" rx="7" fill="#26233A" stroke="#D0BCFF" stroke-opacity="0.45"/>
+
+  <rect x="28" y="28" width="258" height="28" rx="14" fill="#172A3A" stroke="#4D89A8" stroke-width="1.2"/>
+  <circle cx="45" cy="42" r="4" fill="#80D8FF"/>
+  <text x="58" y="46" fill="#D1F1FF" font-size="11" font-weight="700" class="mono">2 STARS · APACHE-2.0 · QEMU</text>
+
+  <text x="28" y="94" fill="#FFFFFF" font-size="25" font-weight="800" class="sans">EmberbirdOS &amp; Waydroid</text>
+  <text x="28" y="122" fill="#B8E8FC" font-size="13.5" font-weight="600" class="sans">Open-source Windows Subsystem for Android</text>
+  <text x="28" y="142" fill="#99A6B8" font-size="12.5" class="sans">Android-x86_64 inside QEMU+WHPX VMs (1,183 pinned</text>
+  <text x="28" y="160" fill="#99A6B8" font-size="12.5" class="sans">projects), 14 Emberbird CI workflows &amp; Waydroid PRs.</text>
+
+  <rect x="28" y="180" width="532" height="40" rx="14" fill="#1A2232" stroke="#2B394F" stroke-width="1.2"/>
+  <text x="44" y="205" fill="#B8E8FC" font-size="13.5" font-weight="700" class="sans">1,183 Locked Repos</text>
+  <text x="206" y="205" fill="#99A6B8" font-size="12.5" class="sans">·  9 Releases  ·  Waydroid #2393 Open</text>
+
+  <rect x="28" y="234" width="114" height="26" rx="13" fill="#1A2B3D"/>
+  <text x="42" y="251" fill="#B8E8FC" font-size="11" font-weight="700" class="mono">QEMU + WHPX</text>
+
+  <rect x="150" y="234" width="106" height="26" rx="13" fill="#232038"/>
+  <text x="165" y="251" fill="#EADDFF" font-size="11" font-weight="700" class="mono">PowerShell</text>
+
+  <rect x="264" y="234" width="90" height="26" rx="13" fill="#1B2E26"/>
+  <text x="281" y="251" fill="#A7F3D0" font-size="11" font-weight="700" class="mono">Waydroid</text>
+
+  <text x="546" y="252" fill="#80D8FF" font-size="18" font-weight="800" class="sans">↗</text>
+  <rect x="1" y="1" width="586" height="278" rx="27" stroke="#263345" stroke-width="1.5"/>
+</svg>

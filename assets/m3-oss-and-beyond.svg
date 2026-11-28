@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="295" viewBox="0 0 1200 295" fill="none" role="img" aria-label="Upstream Open Source Contributions and Interests and Hobbies">
+  <defs>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Segoe UI', system-ui, sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', ui-monospace, monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="295" rx="28" fill="#14121B" stroke="#2D293B" stroke-width="1.5"/>
+
+    <!-- Left Card: Upstream OSS & YouTube Creator -->
+    <rect x="28" y="26" width="562" height="243" rx="24" fill="#1A1826" stroke="#D0BCFF" stroke-opacity="0.28"/>
+    <text x="50" y="56" fill="#D0BCFF" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">UPSTREAM OSS &amp; TECH CONTENT</text>
+
+    <!-- PR 1: Merged -->
+    <rect x="48" y="72" width="522" height="46" rx="15" fill="#182A24"/>
+    <rect x="60" y="83" width="76" height="24" rx="12" fill="#0A4F38"/><text x="72" y="99" fill="#A7F3D0" font-size="11" font-weight="700" class="mono">MERGED</text>
+    <text x="148" y="99" fill="#FFFFFF" font-size="13" font-weight="700" class="sans">Morsmalleo/AhMyth-Client #1 · Build &amp; Persistence</text>
+
+    <!-- PR 2: Waydroid -->
+    <rect x="48" y="126" width="522" height="46" rx="15" fill="#1A2533"/>
+    <rect x="60" y="137" width="76" height="24" rx="12" fill="#004D6B"/><text x="78" y="153" fill="#B8E8FC" font-size="11" font-weight="700" class="mono">OPEN</text>
+    <text x="148" y="153" fill="#FFFFFF" font-size="13" font-weight="700" class="sans">waydroid/waydroid #2393/#2392/#2388 · Android 13–16</text>
+
+    <!-- PR 3: Omi + Creator -->
+    <rect x="48" y="180" width="522" height="46" rx="15" fill="#252034"/>
+    <rect x="60" y="191" width="76" height="24" rx="12" fill="#4F378B"/><text x="78" y="207" fill="#EADDFF" font-size="11" font-weight="700" class="mono">OPEN</text>
+    <text x="148" y="207" fill="#FFFFFF" font-size="13" font-weight="700" class="sans">BasedHardware/omi #20023 · MCP Token Cache Safety</text>
+
+    <text x="50" y="251" fill="#F28B82" font-size="12.5" font-weight="700" class="sans">▶  Tech Made Easy India (@BangerSoul)</text>
+    <text x="322" y="251" fill="#A9A1B8" font-size="12" class="sans">·  Fastboot, ROMs &amp; Tutorials</text>
+
+    <!-- Right Card: Interests & Hobbies (M3 Expressive Capsules) -->
+    <rect x="610" y="26" width="562" height="243" rx="24" fill="#191822" stroke="#FFB784" stroke-opacity="0.28"/>
+    <text x="632" y="56" fill="#FFB784" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">INTERESTS, HOBBIES &amp; OFF-CLOCK</text>
+
+    <!-- Expressive Pill Grid -->
+    <rect x="632" y="74" width="254" height="54" rx="27" fill="#172B24" stroke="#7CF5B8" stroke-opacity="0.35"/>
+    <circle cx="659" cy="101" r="14" fill="#0A4F38"/>
+    <rect x="653" y="95" width="12" height="12" rx="3" stroke="#A7F3D0" stroke-width="1.6"/>
+    <text x="683" y="98" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">ROM Porting</text>
+    <text x="683" y="115" fill="#95C9B4" font-size="11" class="sans">Kernels, Boot v4 &amp; bringups</text>
+
+    <rect x="898" y="74" width="254" height="54" rx="27" fill="#182433" stroke="#80D8FF" stroke-opacity="0.35"/>
+    <circle cx="925" cy="101" r="14" fill="#004D6B"/>
+    <text x="919" y="105" fill="#B8E8FC" font-size="11" font-weight="800" class="mono">$_</text>
+    <text x="949" y="98" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">Linux Customization</text>
+    <text x="949" y="115" fill="#9EC7DA" font-size="11" class="sans">Debian/Ubuntu &amp; workflow tuning</text>
+
+    <rect x="632" y="140" width="254" height="54" rx="27" fill="#28203B" stroke="#D0BCFF" stroke-opacity="0.35"/>
+    <circle cx="659" cy="167" r="14" fill="#4F378B"/>
+    <circle cx="659" cy="167" r="5" fill="#EADDFF"/>
+    <text x="683" y="164" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">AI Agents &amp; Tutorials</text>
+    <text x="683" y="181" fill="#C4B5DC" font-size="11" class="sans">Local LLMs + Tech Made Easy India</text>
+
+    <rect x="898" y="140" width="254" height="54" rx="27" fill="#2E2019" stroke="#FFB784" stroke-opacity="0.35"/>
+    <circle cx="925" cy="167" r="14" fill="#5E3012"/>
+    <circle cx="925" cy="167" r="6" stroke="#FFDCC4" stroke-width="1.6"/>
+    <text x="949" y="164" fill="#FFFFFF" font-size="13.5" font-weight="700" class="sans">Exploring Places</text>
+    <text x="949" y="181" fill="#D9B7A3" font-size="11" class="sans">Travel &amp; discovering new spots</text>
+
+    <!-- Bottom Wide Playful Capsules with Crisp Vector Icons -->
+    <rect x="632" y="206" width="254" height="44" rx="22" fill="#1F2E22" stroke="#7CF5B8" stroke-opacity="0.35"/>
+    <circle cx="658" cy="228" r="12" fill="#0A4F38"/>
+    <path d="M652 232 L658 220 L664 232 Z" stroke="#A7F3D0" stroke-width="1.6" stroke-linejoin="round"/>
+    <circle cx="658" cy="233" r="2.2" fill="#A7F3D0"/>
+    <text x="680" y="233" fill="#A7F3D0" font-size="13" font-weight="700" class="sans">Badminton &amp; Rallies</text>
+
+    <rect x="898" y="206" width="254" height="44" rx="22" fill="#2A2029" stroke="#F4B8E4" stroke-opacity="0.35"/>
+    <circle cx="924" cy="228" r="12" fill="#59284C"/>
+    <path d="M920 223 L929 228 L920 233 Z" fill="#FBCFE8"/>
+    <text x="946" y="233" fill="#FBCFE8" font-size="13" font-weight="700" class="sans">Series &amp; Documentaries</text>
+</svg>

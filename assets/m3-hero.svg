@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" role="img" aria-label="Azmathulla Shaik - Material Design 3 Hero">
+  <defs>
+    <linearGradient id="m3Surface" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13101C"/>
+      <stop offset="52%" stop-color="#1A1627"/>
+      <stop offset="100%" stop-color="#141E2E"/>
+    </linearGradient>
+    <linearGradient id="m3Card" x1="756" y1="36" x2="1156" y2="322" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#252036"/>
+      <stop offset="100%" stop-color="#191826"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="48" y1="90" x2="540" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="62%" stop-color="#EADDFF"/>
+      <stop offset="100%" stop-color="#B8E8FC"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Segoe UI', system-ui, -apple-system, sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      @keyframes dashFlow { to { stroke-dashoffset: -28; } }
+      .flowLine { stroke-dasharray: 7 7; animation: dashFlow 2.6s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- Base M3 Surface -->
+  <rect width="1200" height="360" rx="32" fill="url(#m3Surface)"/>
+
+  <!-- Expressive M3 Geometric Ring Motif (strictly inside frame) -->
+  <circle cx="1116" cy="76" r="64" stroke="#2D2644" stroke-width="1.5"/>
+  <circle cx="1116" cy="76" r="42" stroke="#213D3A" stroke-width="1.2" stroke-dasharray="6 6"/>
+
+  <!-- Status Tonal Pill (M3 Secondary Container) -->
+  <rect x="48" y="36" width="388" height="34" rx="17" fill="#1F352E" stroke="#6EE7B7" stroke-opacity="0.4" stroke-width="1.2"/>
+  <circle cx="68" cy="53" r="5" fill="#7CF5B8"/>
+  <text x="84" y="57.5" fill="#A7F3D0" font-size="12" font-weight="700" letter-spacing="0.6" class="mono">OPEN TO GLOBAL ROLES · HYDERABAD, IN</text>
+
+  <!-- Hero Display Typography -->
+  <text x="48" y="128" fill="url(#nameGrad)" font-size="48" font-weight="800" letter-spacing="0.5" class="sans">Azmathulla Shaik</text>
+  <text x="48" y="164" fill="#D0BCFF" font-size="18.5" font-weight="700" class="sans">AI &amp; Full-Stack Engineer  ·  Android &amp; Linux Systems Engineer</text>
+
+  <!-- Concise High-Impact Value Line -->
+  <text x="48" y="200" fill="#CAC4D0" font-size="14" class="sans">Shipping voice-first AI agents, LineageOS &amp; Linux 6.6 device bringups, QEMU</text>
+  <text x="48" y="222" fill="#CAC4D0" font-size="14" class="sans">Android VMs, and high-throughput CI — grounded in 5+ yrs IT &amp; field execution.</text>
+
+  <!-- 4 M3 Metric Capsules -->
+  <rect x="48" y="254" width="154" height="68" rx="20" fill="#231F31" stroke="#D0BCFF" stroke-opacity="0.28"/>
+  <text x="66" y="284" fill="#EADDFF" font-size="22" font-weight="800" class="sans">60 / 60</text>
+  <text x="66" y="305" fill="#A9A1B8" font-size="11.5" font-weight="600" class="sans">Voice AI Eval</text>
+
+  <rect x="214" y="254" width="158" height="68" rx="20" fill="#182722" stroke="#7CF5B8" stroke-opacity="0.28"/>
+  <text x="232" y="284" fill="#A7F3D0" font-size="22" font-weight="800" class="sans">13m 47s</text>
+  <text x="232" y="305" fill="#8FB8A8" font-size="11.5" font-weight="600" class="sans">ROM CI (vs ~60m)</text>
+
+  <rect x="384" y="254" width="166" height="68" rx="20" fill="#2B201A" stroke="#FFB784" stroke-opacity="0.28"/>
+  <text x="402" y="284" fill="#FFDCC4" font-size="22" font-weight="800" class="sans">120+ Accts</text>
+  <text x="402" y="305" fill="#C7A693" font-size="11.5" font-weight="600" class="sans">105%+ Quota · +18% YoY</text>
+
+  <rect x="562" y="254" width="154" height="68" rx="20" fill="#182430" stroke="#80D8FF" stroke-opacity="0.28"/>
+  <text x="580" y="284" fill="#B8E8FC" font-size="22" font-weight="800" class="sans">B.Tech CSE</text>
+  <text x="580" y="305" fill="#8FB4C7" font-size="11.5" font-weight="600" class="sans">EN · HI · TE Fluent</text>
+
+  <!-- Right Elevated M3 Stack Card -->
+  <rect x="756" y="36" width="400" height="286" rx="28" fill="url(#m3Card)" stroke="#38324D" stroke-width="1.2"/>
+  <text x="782" y="68" fill="#D0BCFF" font-size="11" font-weight="700" letter-spacing="0.8" class="mono">@BANGERSOUL · ARCHITECTURE</text>
+  <rect x="1074" y="50" width="56" height="24" rx="12" fill="#382B59"/>
+  <text x="1086" y="66" fill="#EADDFF" font-size="11" font-weight="700" class="mono">2026</text>
+
+  <!-- Layer Pill 1 -->
+  <rect x="782" y="88" width="348" height="58" rx="18" fill="#2E2547" stroke="#D0BCFF" stroke-opacity="0.35"/>
+  <circle cx="808" cy="117" r="12" fill="#4F378B"/>
+  <path d="M803 117 L807 121 L814 113" stroke="#EADDFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="830" y="112" fill="#EADDFF" font-size="13" font-weight="700" class="sans">Voice AI &amp; Full-Stack Apps</text>
+  <text x="830" y="131" fill="#C4B5DC" font-size="11.5" class="sans">Next.js 15 · Whisper · FastAPI · MCP</text>
+
+  <line x1="956" y1="146" x2="956" y2="168" stroke="#80D8FF" stroke-width="2" class="flowLine"/>
+
+  <!-- Layer Pill 2 -->
+  <rect x="782" y="168" width="348" height="58" rx="18" fill="#1B2A38" stroke="#80D8FF" stroke-opacity="0.35"/>
+  <circle cx="808" cy="197" r="12" fill="#004D6B"/>
+  <rect x="802" y="191" width="12" height="12" rx="3" stroke="#B8E8FC" stroke-width="1.8"/>
+  <text x="830" y="192" fill="#D1F1FF" font-size="13" font-weight="700" class="sans">CI/CD &amp; Cloud Build Pipelines</text>
+  <text x="830" y="211" fill="#9EC7DA" font-size="11.5" class="sans">GitHub Actions · Namespace · Docker</text>
+
+  <line x1="956" y1="226" x2="956" y2="248" stroke="#7CF5B8" stroke-width="2" class="flowLine"/>
+
+  <!-- Layer Pill 3 -->
+  <rect x="782" y="248" width="348" height="58" rx="18" fill="#182D26" stroke="#7CF5B8" stroke-opacity="0.35"/>
+  <circle cx="808" cy="277" r="12" fill="#0A4F38"/>
+  <circle cx="808" cy="277" r="4" fill="#A7F3D0"/>
+  <text x="830" y="272" fill="#C8FDE4" font-size="13" font-weight="700" class="sans">Android Bringup &amp; Kernels</text>
+  <text x="830" y="291" fill="#95C9B4" font-size="11.5" class="sans">LineageOS 21 · Linux 6.6 · QEMU/WHPX</text>
+
+  <!-- Specular Top Hairline -->
+  <rect x="1" y="1" width="1198" height="358" rx="31" stroke="#302B40" stroke-width="1.5"/>
+</svg>

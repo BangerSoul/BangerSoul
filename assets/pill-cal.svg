@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="44" viewBox="0 0 188 44" fill="none" role="img" aria-label="Book 15m Intro Call">
+  <rect x="1" y="1" width="186" height="42" rx="21" fill="#D0BCFF"/>
+  <circle cx="25" cy="22" r="9" fill="#381E72"/>
+  <path d="M25 17.5 V22.5 L28 24.5" stroke="#EADDFF" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="44" y="26.5" fill="#21005D" font-family="'DejaVu Sans', sans-serif" font-size="13.5" font-weight="800">Book 15m Call</text>
+</svg>

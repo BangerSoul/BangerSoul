@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="588" height="280" viewBox="0 0 588 280" fill="none" role="img" aria-label="AI Agents, JobHunterAI and Automation">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="588" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#20192D"/>
+      <stop offset="55%" stop-color="#1B1626"/>
+      <stop offset="100%" stop-color="#1E1723"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Segoe UI', system-ui, sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', ui-monospace, monospace; }
+    </style>
+  </defs>
+  <rect width="588" height="280" rx="28" fill="url(#bg4)"/>
+
+  <!-- Agent Constellation Graphic -->
+  <rect x="444" y="28" width="116" height="76" rx="16" fill="#261F38" stroke="#D0BCFF" stroke-opacity="0.45"/>
+  <line x1="472" y1="66" x2="504" y2="48" stroke="#D0BCFF" stroke-width="1.6"/>
+  <line x1="472" y1="66" x2="504" y2="84" stroke="#7CF5B8" stroke-width="1.6"/>
+  <line x1="504" y1="48" x2="534" y2="66" stroke="#FFB784" stroke-width="1.6"/>
+  <line x1="504" y1="84" x2="534" y2="66" stroke="#80D8FF" stroke-width="1.6"/>
+  <circle cx="472" cy="66" r="7" fill="#D0BCFF"/>
+  <circle cx="504" cy="48" r="6" fill="#7CF5B8"/>
+  <circle cx="504" cy="84" r="6" fill="#80D8FF"/>
+  <circle cx="534" cy="66" r="7" fill="#FFB784"/>
+
+  <rect x="28" y="28" width="234" height="28" rx="14" fill="#2D2246" stroke="#D0BCFF" stroke-opacity="0.4"/>
+  <circle cx="45" cy="42" r="4" fill="#D0BCFF"/>
+  <text x="58" y="46" fill="#EADDFF" font-size="11" font-weight="700" class="mono">MIT · 43/43 MCP TESTS · 2 FORKS</text>
+
+  <text x="28" y="94" fill="#FFFFFF" font-size="25" font-weight="800" class="sans">JobHunterAI &amp; Agents</text>
+  <text x="28" y="122" fill="#EADDFF" font-size="13.5" font-weight="600" class="sans">Autonomous AI pipelines &amp; stdlib agent runtimes</text>
+  <text x="28" y="142" fill="#A99EB8" font-size="12.5" class="sans">9-site Playwright + Groq ATS engine, azmath-agent,</text>
+  <text x="28" y="160" fill="#A99EB8" font-size="12.5" class="sans">AI-Skills-Registry (MCP) &amp; FMCG DRR WhatsApp bots.</text>
+
+  <rect x="28" y="180" width="532" height="40" rx="14" fill="#241E33" stroke="#3B3152" stroke-width="1.2"/>
+  <text x="44" y="205" fill="#EADDFF" font-size="13.5" font-weight="700" class="sans">1 Star · 2 Forks</text>
+  <text x="166" y="205" fill="#A99EB8" font-size="12.5" class="sans">·  43/43 Registry Tests  ·  Omi #20023 Open</text>
+
+  <rect x="28" y="234" width="90" height="26" rx="13" fill="#2F234A"/>
+  <text x="44" y="251" fill="#EADDFF" font-size="11" font-weight="700" class="mono">FastAPI</text>
+
+  <rect x="126" y="234" width="112" height="26" rx="13" fill="#1D2A38"/>
+  <text x="141" y="251" fill="#B8E8FC" font-size="11" font-weight="700" class="mono">Playwright</text>
+
+  <rect x="246" y="234" width="112" height="26" rx="13" fill="#32231B"/>
+  <text x="260" y="251" fill="#FFDCC4" font-size="11" font-weight="700" class="mono">Ollama · MCP</text>
+
+  <text x="546" y="252" fill="#D0BCFF" font-size="18" font-weight="800" class="sans">↗</text>
+  <rect x="1" y="1" width="586" height="278" rx="27" stroke="#352C47" stroke-width="1.5"/>
+</svg>
