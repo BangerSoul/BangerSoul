@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" fill="none" role="img" aria-label="AI and CI Engineering Playbook">
+  <defs>
+    <linearGradient id="bgPlaybook" x1="0" y1="0" x2="1200" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171B26"/>
+      <stop offset="55%" stop-color="#181523"/>
+      <stop offset="100%" stop-color="#1A2220"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'DejaVu Sans', 'Segoe UI', system-ui, sans-serif; }
+      .mono { font-family: 'DejaVu Sans Mono', ui-monospace, monospace; }
+    </style>
+  </defs>
+  <rect width="1200" height="176" rx="28" fill="url(#bgPlaybook)"/>
+
+  <!-- Top Badge -->
+  <rect x="28" y="24" width="340" height="28" rx="14" fill="#232B3D" stroke="#80D8FF" stroke-opacity="0.4"/>
+  <circle cx="45" cy="38" r="4" fill="#80D8FF"/>
+  <text x="58" y="42" fill="#B8E8FC" font-size="11" font-weight="700" class="mono">MIT · AI WORKFLOWS &amp; 8x16 CI PRUNING</text>
+
+  <!-- Title & Copy -->
+  <text x="28" y="84" fill="#FFFFFF" font-size="25" font-weight="800" class="sans">AI &amp; CI Engineering Playbook</text>
+  <text x="28" y="110" fill="#B8C2D1" font-size="13" font-weight="500" class="sans">Multi-agent orchestration (AGENTS.md · subagents · quota-guard) &amp; LineageOS 8x16 CI pruning builders</text>
+
+  <!-- Right Panel: Core Mechanisms -->
+  <rect x="854" y="22" width="318" height="132" rx="20" fill="#1D1A2B" stroke="#37314E" stroke-width="1.2"/>
+  <text x="874" y="46" fill="#D0BCFF" font-size="10.5" font-weight="700" letter-spacing="1.1" class="mono">VERIFIED PLAYBOOK TOOLKIT</text>
+
+  <rect x="874" y="58" width="146" height="26" rx="13" fill="#17342B"/>
+  <text x="947" y="75" fill="#A7F3D0" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">2-Batch + Sparse</text>
+  <rect x="1028" y="58" width="126" height="26" rx="13" fill="#1D2A38"/>
+  <text x="1091" y="75" fill="#B8E8FC" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">zstd SquashFS</text>
+
+  <rect x="874" y="90" width="136" height="26" rx="13" fill="#2D2246"/>
+  <text x="942" y="107" fill="#EADDFF" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">-g0 / -g1 / GoCap</text>
+  <rect x="1018" y="90" width="136" height="26" rx="13" fill="#32231B"/>
+  <text x="1086" y="107" fill="#FFDCC4" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">AVB / ELF / EROFS</text>
+
+  <text x="874" y="139" fill="#9E96B0" font-size="11.5" font-weight="600" class="sans">Poplar · VyaparVani · Registry · Agent</text>
+  <text x="1146" y="140" fill="#80D8FF" font-size="17" font-weight="800" class="sans">↗</text>
+
+  <!-- Bottom Left Chips -->
+  <rect x="28" y="128" width="106" height="26" rx="13" fill="#2D2246"/>
+  <text x="81" y="145" fill="#EADDFF" font-size="11" font-weight="700" text-anchor="middle" class="mono">AGENTS.md</text>
+
+  <rect x="142" y="128" width="112" height="26" rx="13" fill="#1D2A38"/>
+  <text x="198" y="145" fill="#B8E8FC" font-size="11" font-weight="700" text-anchor="middle" class="mono">quota-guard</text>
+
+  <rect x="262" y="128" width="156" height="26" rx="13" fill="#17342B"/>
+  <text x="340" y="145" fill="#A7F3D0" font-size="11" font-weight="700" text-anchor="middle" class="mono">prune-unused.xml</text>
+
+  <rect x="426" y="128" width="144" height="26" rx="13" fill="#32231B"/>
+  <text x="498" y="145" fill="#FFDCC4" font-size="11" font-weight="700" text-anchor="middle" class="mono">60/60 Eval · CI</text>
+
+  <rect x="1" y="1" width="1198" height="174" rx="27" stroke="#2D3145" stroke-width="1.5"/>
+</svg>

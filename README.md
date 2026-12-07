@@ -20,6 +20,10 @@
 <a href="https://github.com/BangerSoul/EmberbirdOS"><img src="./assets/card-emberbird.svg" alt="EmberbirdOS & Waydroid — QEMU WHPX Android VM" width="49%" /></a>
 <a href="https://github.com/BangerSoul/JobHunterAI"><img src="./assets/card-ai-agents.svg" alt="JobHunterAI, azmath-agent & AI-Skills-Registry" width="49%" /></a>
 
+<br/>
+
+<a href="https://github.com/BangerSoul/ai-ci-engineering-playbook"><img src="./assets/card-ai-ci-playbook.svg" alt="AI & CI Engineering Playbook — Multi-Agent Workflows & Constrained 8x16 CI Pruning Builders" width="100%" /></a>
+
 <br/><br/>
 
 <img src="./assets/m3-stack-matrix.svg" alt="Material Design 3 Technical Stack Matrix" width="100%" />
@@ -38,7 +42,7 @@
 <summary><sub><b>Quick Index · All Repositories &amp; Upstream Links</b></sub></summary>
 <br/>
 
-[VyaparVani](https://github.com/BangerSoul/vyaparvani) ([Live Demo](https://vyaparvani-iota.vercel.app)) · [Lenovo TB311FU Device Tree](https://github.com/BangerSoul/android_device_lenovo_poplar) · [Kernel](https://github.com/BangerSoul/android_kernel_lenovo_poplar) · [Local Manifests](https://github.com/BangerSoul/local_manifests_poplar) · [EmberbirdOS](https://github.com/BangerSoul/EmberbirdOS) · [Emberbird](https://github.com/BangerSoul/Emberbird) · [JobHunterAI](https://github.com/BangerSoul/JobHunterAI) · [azmath-agent](https://github.com/BangerSoul/azmath-agent) · [AI-Skills-Registry](https://github.com/BangerSoul/AI-Skills-Registry) · [aether-os](https://github.com/BangerSoul/aether-os) · [Email-Bot](https://github.com/BangerSoul/Email-Bot) · [Aivance](https://github.com/BangerSoul/Aivance) · [WhatsApp MTD Sales Automation](https://github.com/BangerSoul/whatsapp-mtd-sales-automation) · [AhMyth PR #1 (Merged)](https://github.com/Morsmalleo/AhMyth-Google-Play-Service-Client/pull/1) · [Waydroid PR #2393](https://github.com/waydroid/waydroid/pull/2393) · [Omi PR #20023](https://github.com/BasedHardware/omi/pull/20023)
+[VyaparVani](https://github.com/BangerSoul/vyaparvani) ([Live Demo](https://vyaparvani-iota.vercel.app)) · [AI &amp; CI Playbook](https://github.com/BangerSoul/ai-ci-engineering-playbook) · [Lenovo TB311FU Device Tree](https://github.com/BangerSoul/android_device_lenovo_poplar) · [Kernel](https://github.com/BangerSoul/android_kernel_lenovo_poplar) · [Local Manifests](https://github.com/BangerSoul/local_manifests_poplar) · [EmberbirdOS](https://github.com/BangerSoul/EmberbirdOS) · [Emberbird](https://github.com/BangerSoul/Emberbird) · [JobHunterAI](https://github.com/BangerSoul/JobHunterAI) · [azmath-agent](https://github.com/BangerSoul/azmath-agent) · [AI-Skills-Registry](https://github.com/BangerSoul/AI-Skills-Registry) · [aether-os](https://github.com/BangerSoul/aether-os) · [Email-Bot](https://github.com/BangerSoul/Email-Bot) · [Aivance](https://github.com/BangerSoul/Aivance) · [WhatsApp MTD Sales Automation](https://github.com/BangerSoul/whatsapp-mtd-sales-automation) · [AhMyth PR #1 (Merged)](https://github.com/Morsmalleo/AhMyth-Google-Play-Service-Client/pull/1) · [Waydroid PR #2393](https://github.com/waydroid/waydroid/pull/2393) · [Omi PR #20023](https://github.com/BasedHardware/omi/pull/20023)
 
 </details>
 
