@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" role="img" aria-label="Azmathulla Shaik - Material Design 3 Hero">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none" role="img" aria-label="Shaik Azmathulla - L1/L2 Application Support and SaaS Technical Support Hero">
   <defs>
     <linearGradient id="m3Surface" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#13101C"/>
@@ -22,74 +22,62 @@
     </style>
   </defs>
 
-  <!-- Base M3 Surface -->
   <rect width="1200" height="360" rx="32" fill="url(#m3Surface)"/>
-
-  <!-- Expressive M3 Geometric Ring Motif (strictly inside frame) -->
   <circle cx="1116" cy="76" r="64" stroke="#2D2644" stroke-width="1.5"/>
   <circle cx="1116" cy="76" r="42" stroke="#213D3A" stroke-width="1.2" stroke-dasharray="6 6"/>
 
-  <!-- Status Tonal Pill (M3 Secondary Container) -->
-  <rect x="48" y="36" width="388" height="34" rx="17" fill="#1F352E" stroke="#6EE7B7" stroke-opacity="0.4" stroke-width="1.2"/>
+  <rect x="48" y="36" width="516" height="34" rx="17" fill="#1F352E" stroke="#6EE7B7" stroke-opacity="0.4" stroke-width="1.2"/>
   <circle cx="68" cy="53" r="5" fill="#7CF5B8"/>
-  <text x="84" y="57.5" fill="#A7F3D0" font-size="12" font-weight="700" letter-spacing="0.6" class="mono">OPEN TO GLOBAL ROLES · HYDERABAD, IN</text>
+  <text x="84" y="57.5" fill="#A7F3D0" font-size="11.5" font-weight="700" letter-spacing="0.5" class="mono">HYDERABAD, IN · IMMEDIATE JOINER · PAN-INDIA &amp; REMOTE</text>
 
-  <!-- Hero Display Typography -->
-  <text x="48" y="128" fill="url(#nameGrad)" font-size="48" font-weight="800" letter-spacing="0.5" class="sans">Azmathulla Shaik</text>
-  <text x="48" y="164" fill="#D0BCFF" font-size="18.5" font-weight="700" class="sans">AI &amp; Full-Stack Engineer  ·  Android &amp; Linux Systems Engineer</text>
+  <text x="48" y="128" fill="url(#nameGrad)" font-size="48" font-weight="800" letter-spacing="0.5" class="sans">Shaik Azmathulla</text>
+  <text x="48" y="164" fill="#D0BCFF" font-size="18.5" font-weight="700" class="sans">L1/L2 Application Support  ·  SaaS Technical Support</text>
 
-  <!-- Concise High-Impact Value Line -->
-  <text x="48" y="200" fill="#CAC4D0" font-size="14" class="sans">Shipping voice-first AI agents, LineageOS &amp; Linux 6.6 device bringups, QEMU</text>
-  <text x="48" y="222" fill="#CAC4D0" font-size="14" class="sans">Android VMs, and high-throughput CI — grounded in 5+ yrs IT &amp; field execution.</text>
+  <text x="48" y="200" fill="#CAC4D0" font-size="13.5" class="sans">14 mos BFSI IT support at HDFC Bank (40+ SLA tickets/day) + 4 yrs B2B CRM,</text>
+  <text x="48" y="222" fill="#CAC4D0" font-size="13.5" class="sans">distributor ops &amp; onboarding. AI-assisted workflows &amp; PoCs (non-coding).</text>
 
-  <!-- 4 M3 Metric Capsules -->
-  <rect x="48" y="254" width="138" height="68" rx="20" fill="#231F31" stroke="#D0BCFF" stroke-opacity="0.28"/>
-  <text x="117" y="284" fill="#EADDFF" font-size="21" font-weight="800" text-anchor="middle" class="sans">60 / 60</text>
-  <text x="117" y="305" fill="#A9A1B8" font-size="11.5" font-weight="600" text-anchor="middle" class="sans">Voice AI Eval</text>
+  <rect x="48" y="254" width="160" height="68" rx="20" fill="#231F31" stroke="#D0BCFF" stroke-opacity="0.28"/>
+  <text x="128" y="284" fill="#EADDFF" font-size="21" font-weight="800" text-anchor="middle" class="sans">40+ / day</text>
+  <text x="128" y="305" fill="#A9A1B8" font-size="11.5" font-weight="600" text-anchor="middle" class="sans">HDFC Bank SLA Tickets</text>
 
-  <rect x="196" y="254" width="166" height="68" rx="20" fill="#182722" stroke="#7CF5B8" stroke-opacity="0.28"/>
-  <text x="279" y="284" fill="#A7F3D0" font-size="21" font-weight="800" text-anchor="middle" class="sans">13m 47s</text>
-  <text x="279" y="305" fill="#8FB8A8" font-size="11.5" font-weight="600" text-anchor="middle" class="sans">ROM CI vs ~60m</text>
+  <rect x="218" y="254" width="174" height="68" rx="20" fill="#182722" stroke="#7CF5B8" stroke-opacity="0.28"/>
+  <text x="305" y="284" fill="#A7F3D0" font-size="18" font-weight="800" text-anchor="middle" class="sans">AD · Intune</text>
+  <text x="305" y="305" fill="#8FB8A8" font-size="11.5" font-weight="600" text-anchor="middle" class="sans">Zscaler · M365 · WinSrv</text>
 
-  <rect x="372" y="254" width="194" height="68" rx="20" fill="#2B201A" stroke="#FFB784" stroke-opacity="0.28"/>
-  <text x="469" y="284" fill="#FFDCC4" font-size="21" font-weight="800" text-anchor="middle" class="sans">120+ Accts</text>
-  <text x="469" y="305" fill="#C7A693" font-size="11" font-weight="600" text-anchor="middle" class="sans">105%+ Quota · +18% YoY</text>
+  <rect x="402" y="254" width="164" height="68" rx="20" fill="#2B201A" stroke="#FFB784" stroke-opacity="0.28"/>
+  <text x="484" y="284" fill="#FFDCC4" font-size="18" font-weight="800" text-anchor="middle" class="sans">Linux · CRM</text>
+  <text x="484" y="305" fill="#C7A693" font-size="11.5" font-weight="600" text-anchor="middle" class="sans">Ubuntu/Arch · B2B Ops</text>
 
   <rect x="576" y="254" width="156" height="68" rx="20" fill="#182430" stroke="#80D8FF" stroke-opacity="0.28"/>
-  <text x="654" y="284" fill="#B8E8FC" font-size="20" font-weight="800" text-anchor="middle" class="sans">B.Tech CSE</text>
-  <text x="654" y="305" fill="#8FB4C7" font-size="11.5" font-weight="600" text-anchor="middle" class="sans">EN · HI · TE Fluent</text>
+  <text x="654" y="284" fill="#B8E8FC" font-size="18" font-weight="800" text-anchor="middle" class="sans">B.Tech CSE</text>
+  <text x="654" y="305" fill="#8FB4C7" font-size="11.5" font-weight="600" text-anchor="middle" class="sans">Minor IT · EN/HI/TE/UR</text>
 
-  <!-- Right Elevated M3 Stack Card -->
   <rect x="756" y="36" width="400" height="286" rx="28" fill="url(#m3Card)" stroke="#38324D" stroke-width="1.2"/>
-  <text x="782" y="68" fill="#D0BCFF" font-size="11" font-weight="700" letter-spacing="0.8" class="mono">@BANGERSOUL · ARCHITECTURE</text>
+  <text x="782" y="68" fill="#D0BCFF" font-size="11" font-weight="700" letter-spacing="0.8" class="mono">@BANGERSOUL · SUPPORT FOCUS</text>
   <rect x="1074" y="50" width="56" height="24" rx="12" fill="#382B59"/>
   <text x="1086" y="66" fill="#EADDFF" font-size="11" font-weight="700" class="mono">2026</text>
 
-  <!-- Layer Pill 1 -->
   <rect x="782" y="88" width="348" height="58" rx="18" fill="#2E2547" stroke="#D0BCFF" stroke-opacity="0.35"/>
   <circle cx="808" cy="117" r="12" fill="#4F378B"/>
   <path d="M803 117 L807 121 L814 113" stroke="#EADDFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="830" y="112" fill="#EADDFF" font-size="13" font-weight="700" class="sans">Voice AI &amp; Full-Stack Apps</text>
-  <text x="830" y="131" fill="#C4B5DC" font-size="11.5" class="sans">Next.js 15 · Whisper · FastAPI · MCP</text>
+  <text x="830" y="112" fill="#EADDFF" font-size="13" font-weight="700" class="sans">BFSI &amp; L1/L2 SLA Triage</text>
+  <text x="830" y="131" fill="#C4B5DC" font-size="11.5" class="sans">AD · Intune · Zscaler · M365 · Endpoints</text>
 
   <line x1="956" y1="146" x2="956" y2="168" stroke="#80D8FF" stroke-width="2" class="flowLine"/>
 
-  <!-- Layer Pill 2 -->
   <rect x="782" y="168" width="348" height="58" rx="18" fill="#1B2A38" stroke="#80D8FF" stroke-opacity="0.35"/>
   <circle cx="808" cy="197" r="12" fill="#004D6B"/>
   <rect x="802" y="191" width="12" height="12" rx="3" stroke="#B8E8FC" stroke-width="1.8"/>
-  <text x="830" y="192" fill="#D1F1FF" font-size="13" font-weight="700" class="sans">CI/CD &amp; Cloud Build Pipelines</text>
-  <text x="830" y="211" fill="#9EC7DA" font-size="11.5" class="sans">GitHub Actions · Namespace · Docker</text>
+  <text x="830" y="192" fill="#D1F1FF" font-size="13" font-weight="700" class="sans">SaaS Diagnostics &amp; Onboarding</text>
+  <text x="830" y="211" fill="#9EC7DA" font-size="11.5" class="sans">DevTools · curl/API · .env · OAuth · CRM</text>
 
   <line x1="956" y1="226" x2="956" y2="248" stroke="#7CF5B8" stroke-width="2" class="flowLine"/>
 
-  <!-- Layer Pill 3 -->
   <rect x="782" y="248" width="348" height="58" rx="18" fill="#182D26" stroke="#7CF5B8" stroke-opacity="0.35"/>
   <circle cx="808" cy="277" r="12" fill="#0A4F38"/>
   <circle cx="808" cy="277" r="4" fill="#A7F3D0"/>
-  <text x="830" y="272" fill="#C8FDE4" font-size="13" font-weight="700" class="sans">Android Bringup &amp; Kernels</text>
-  <text x="830" y="291" fill="#95C9B4" font-size="11.5" class="sans">LineageOS 21 · Linux 6.6 · QEMU/WHPX</text>
+  <text x="830" y="272" fill="#C8FDE4" font-size="13" font-weight="700" class="sans">Linux, Docker &amp; AI PoC Testing</text>
+  <text x="830" y="291" fill="#95C9B4" font-size="11.5" class="sans">Ubuntu/Arch · Logs · AI-Assisted Workflows</text>
 
-  <!-- Specular Top Hairline -->
   <rect x="1" y="1" width="1198" height="358" rx="31" stroke="#302B40" stroke-width="1.5"/>
 </svg>
