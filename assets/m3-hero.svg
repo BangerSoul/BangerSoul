@@ -33,7 +33,7 @@
   <text x="48" y="128" fill="url(#nameGrad)" font-size="48" font-weight="800" letter-spacing="0.5" class="sans">Shaik Azmathulla</text>
   <text x="48" y="164" fill="#D0BCFF" font-size="18.5" font-weight="700" class="sans">Junior Java Developer  ·  Java 17 · REST APIs · SQL · JDBC</text>
 
-  <text x="48" y="200" fill="#CAC4D0" font-size="13.5" class="sans">B.Tech CSE (First Class) + 4 yrs BFSI IT support (HDFC Bank) &amp; B2B/HRMS ops.</text>
+  <text x="48" y="200" fill="#CAC4D0" font-size="13.5" class="sans">B.Tech CSE (First Class) · 4+ yrs: HDFC Bank IT (14 mo), B2B &amp; HRMS ops.</text>
   <text x="48" y="222" fill="#CAC4D0" font-size="13.5" class="sans">Building clean, tested Java 17 APIs &amp; transitioning into Spring Boot 3 backends.</text>
 
   <rect x="48" y="254" width="160" height="68" rx="20" fill="#231F31" stroke="#D0BCFF" stroke-opacity="0.28"/>

@@ -21,6 +21,11 @@ This document maps every Java and backend skill across my public GitHub reposito
 | **Defensive JDBC & SQL Design** | `repository/JdbcTicketRepositoryExample.java`, `sql/schema.sql`, `sql/practice_queries.sql` | Injects `DataSource` (no hardcoded creds), wraps `Connection`/`PreparedStatement` in `try-with-resources`, restores `autoCommit`, uses `setBigDecimal` & `executeBatch()`. | Prevents connection leaks, SQL injection, N+1 inserts, and partial writes in relational MySQL 8 workloads. |
 | **HTTP Server & Integration Testing** | `controller/ApiServer.java`, `util/MiniJson.java`, `src/test/.../TestRunner.java` | Runs `com.sun.net.httpserver.HttpServer` + tests full REST lifecycle via Java 17 `java.net.http.HttpClient`. | Demonstrates end-to-end verification of status codes, JSON escaping, and business rules with zero dependency setup. |
 
+**Self-Audit (Known Trade-offs I Would Fix Next):**
+- **Same-ticket lost updates:** `TicketService.updateStatus` and `quoteAndApplyBilling` perform read-modify-write (`getTicket` → `save`) without per-ticket atomicity. Fix: `ConcurrentHashMap.computeIfPresent` in-memory, or JPA `@Version` optimistic locking / `SELECT ... FOR UPDATE` in MySQL.
+- **Duplicate serial race test:** `TestRunner.testConcurrencySafety` stress-tests 8 threads creating 25 tickets each; next test to add is 8 threads registering the *same* serial number simultaneously (asserting exactly one `201` and seven `409`s via `InMemoryApplianceRepository`'s `putIfAbsent`).
+- **Framework migration:** Move `ApiServer`/`MiniJson`/`TestRunner` to **Spring Boot 3 + Jackson + Spring Data JPA + Flyway + JUnit 5/MockMvc**.
+
 ---
 
 ## 2. Original Native Java Plugins & Gradle Build — [`Aivance`](https://github.com/BangerSoul/Aivance)
@@ -38,14 +43,14 @@ This document maps every Java and backend skill across my public GitHub reposito
 ---
 
 ## 3. Public Fork Study & Modernization Audit — [`HRRecordsTerminal`](https://github.com/BangerSoul/HRRecordsTerminal)
-**Attribution:** **Public Fork** of [`AsmaSulthana345/HRRecordsTerminal`](https://github.com/AsmaSulthana345/HRRecordsTerminal) (50 `.java` files, Jakarta Servlet/JSP/JDBC/MySQL). **I did NOT author the original code** — I forked and audited it to sharpen Java EE debugging and Spring Boot 3 migration thinking.
+**Attribution:** **Public Fork** of [`AsmaSulthana345/HRRecordsTerminal`](https://github.com/AsmaSulthana345/HRRecordsTerminal) (51 `.java` files, Jakarta Servlet/JSP/JDBC/MySQL). **I did NOT author the original code** — I forked and audited it to sharpen Java EE debugging and Spring Boot 3 migration thinking.
 
 | Audit Finding (**Which**) | Exact File & Line (**Where**) | What Exists Now (**How**) | Spring Boot 3 Fix (**Why**) |
 |---|---|---|---|
 | **Hardcoded DB Creds & No Pooling** | `DBConnection/Dbc.java:13` | `DriverManager.getConnection("jdbc:mysql://localhost:3306/Organization","root","root")`; returns `null` after `printStackTrace()`. | Replace with **HikariCP `DataSource` + environment variables**, failing fast on misconfiguration. |
 | **Float/Double Money & Div-by-Zero** | `DAOImpl/DaoImpl.java:782-783` (`calculatePayroll`) | `double perDaySalary = emp.getSalary() / att.getWorkingDays();` with no `workingDays == 0` guard. | Switch to **`BigDecimal` (`RoundingMode.HALF_UP`)** and reject `workingDays <= 0`. |
-| **Connection Leak & N+1 Loop Inserts** | `DAOImpl/DaoImpl.java:670-719` (`approveLeave`) | Early `if (!rs.next()) return false;` exits without closing `con`/`ps1`, lacks `finally`, and runs `ps3.executeUpdate()` inside a `while` loop per leave day. | Use **`try-with-resources`** + **`addBatch()`/`executeBatch()`** (implemented in `appliance-service-api-java`). |
-| **GET Mutation & Missing Auth Hardening** | `Servlet/LeaveApprovalServlet.java:20`, `EmployeeLoginServlet.java:19`, `DaoImpl.java:46,179,232` | Approves/rejects leave inside `doGet()`; compares plain-text passwords; calls `Integer.parseInt` without handling `NumberFormatException`; uses `SELECT *`. | Move mutations to **`POST`/`PATCH` with CSRF**, hash passwords with **BCrypt**, validate DTOs (`@Valid`), and rotate session IDs. |
+| **Connection Leak & N+1 Loop Inserts** | `DAOImpl/DaoImpl.java:670-719` (`approveLeave`; leak line `683`, loop insert `707`) | Early `if (!rs.next()) return false;` exits without closing `con`/`ps1`, lacks `finally`, and runs `ps3.executeUpdate()` inside a `while` loop per leave day. | Use **`try-with-resources`** + **`addBatch()`/`executeBatch()`** (implemented in `appliance-service-api-java`). |
+| **GET Mutation & Missing Auth Hardening** | `Servlet/LeaveApprovalServlet.java:19`, `EmployeeLoginServlet.java:19`, `DaoImpl.java:46,179,232` | Approves/rejects leave inside `doGet()`; compares plain-text passwords; calls `Integer.parseInt` without handling `NumberFormatException`; uses `SELECT *`. | Move mutations to **`POST`/`PATCH` with CSRF**, hash passwords with **BCrypt**, validate DTOs (`@Valid`), and rotate session IDs. |
 | **Modern Patterns Observed (Positives)** | `DAO/Dao.java`, `DaoImpl.java:354-384, 491, 697, 724` | Interface-based DAO, `PreparedStatement` parameters, manual `setAutoCommit(false)`/`commit`/`rollback`, Java text blocks (`"""`), `LocalDate`, and `try-with-resources` in newer methods. | Good conceptual foundation that directly translates into Spring Data JPA / `@Transactional`. |
 
 ---
