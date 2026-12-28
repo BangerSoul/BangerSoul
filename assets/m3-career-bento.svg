@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" fill="none" role="img" aria-label="Verified Career and Education Overview V2">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" fill="none" role="img" aria-label="Career and Education Overview 2021 to Present">
   <defs>
     <style>
       .sans { font-family: 'DejaVu Sans', 'Segoe UI', system-ui, sans-serif; }
@@ -6,19 +6,19 @@
     </style>
   </defs>
   <rect width="1200" height="310" rx="28" fill="#14121B" stroke="#2D293B" stroke-width="1.5"/>
-  <text x="32" y="38" fill="#7CF5B8" font-size="11.5" font-weight="700" letter-spacing="1.4" class="mono">VERIFIED CAREER &amp; EDUCATION // JUN 2021 – NOV 2026 (IMMEDIATE JOINER)</text>
+  <text x="32" y="38" fill="#7CF5B8" font-size="11.5" font-weight="700" letter-spacing="1.4" class="mono">CAREER &amp; EDUCATION // JUN 2021 – PRESENT (IMMEDIATE JOINER)</text>
 
-  <!-- Card 1: AEREM -->
+  <!-- Card 1: Gyankaar Technologies Pvt Ltd -->
   <rect x="28" y="54" width="234" height="228" rx="22" fill="#162621" stroke="#7CF5B8" stroke-opacity="0.4"/>
-  <rect x="44" y="70" width="144" height="22" rx="11" fill="#0A4F38"/>
-  <text x="116" y="85" fill="#A7F3D0" font-size="10" font-weight="700" text-anchor="middle" class="mono">SEP 2026 – NOV 2026</text>
-  <text x="44" y="116" fill="#FFFFFF" font-size="15.5" font-weight="800" class="sans">Area Sales Manager</text>
-  <text x="44" y="136" fill="#95C9B4" font-size="11" font-weight="600" class="sans">SunStore Solar (Aerem) · Hyd</text>
-  <text x="44" y="164" fill="#D1EAE0" font-size="11.5" class="sans">• EPC partner onboarding</text>
-  <text x="44" y="185" fill="#D1EAE0" font-size="11.5" class="sans">• 12-hub catalog &amp; stock</text>
-  <text x="44" y="206" fill="#D1EAE0" font-size="11.5" class="sans">• Spec &amp; dispatch triage</text>
+  <rect x="44" y="70" width="150" height="22" rx="11" fill="#0A4F38"/>
+  <text x="119" y="85" fill="#A7F3D0" font-size="10" font-weight="700" text-anchor="middle" class="mono">SEP 2026 – PRESENT</text>
+  <text x="44" y="116" fill="#FFFFFF" font-size="15.5" font-weight="800" class="sans">BDM</text>
+  <text x="44" y="136" fill="#95C9B4" font-size="11" font-weight="600" class="sans">Gyankaar Technologies Pvt Ltd</text>
+  <text x="44" y="164" fill="#D1EAE0" font-size="11.5" class="sans">• B2B software discovery</text>
+  <text x="44" y="185" fill="#D1EAE0" font-size="11.5" class="sans">• Technical scoping &amp; demos</text>
+  <text x="44" y="206" fill="#D1EAE0" font-size="11.5" class="sans">• CRM &amp; onboarding flows</text>
   <rect x="44" y="236" width="202" height="26" rx="13" fill="#0F3528"/>
-  <text x="145" y="253" fill="#A7F3D0" font-size="10" font-weight="700" text-anchor="middle" class="mono">B2B Technical Onboarding</text>
+  <text x="145" y="253" fill="#A7F3D0" font-size="10" font-weight="700" text-anchor="middle" class="mono">Hyderabad · Remote/Hybrid</text>
 
   <!-- Card 2: Diageo -->
   <rect x="274" y="54" width="234" height="228" rx="22" fill="#1E1C2A" stroke="#D0BCFF" stroke-opacity="0.35"/>
@@ -28,9 +28,9 @@
   <text x="290" y="136" fill="#C4B5DC" font-size="11" font-weight="600" class="sans">Diageo (Prayag / SK) · Hyd</text>
   <text x="290" y="164" fill="#DCD4EC" font-size="11.5" class="sans">• 120+ outlets · 20k+ cases</text>
   <text x="290" y="185" fill="#DCD4EC" font-size="11.5" class="sans">• 18% YoY · 105%+ quota</text>
-  <text x="290" y="206" fill="#DCD4EC" font-size="11.5" class="sans">• 85% WOD · 99% collections</text>
+  <text x="290" y="206" fill="#DCD4EC" font-size="11.5" class="sans">• DRR/MTD ops automation</text>
   <rect x="290" y="236" width="202" height="26" rx="13" fill="#32264D"/>
-  <text x="391" y="253" fill="#EADDFF" font-size="10" font-weight="700" text-anchor="middle" class="mono">90%+ Retention · 95%+ Comp</text>
+  <text x="391" y="253" fill="#EADDFF" font-size="10" font-weight="700" text-anchor="middle" class="mono">90%+ Retention · 99% Coll.</text>
 
   <!-- Card 3: Progressive Infovision / HDFC Bank -->
   <rect x="520" y="54" width="234" height="228" rx="22" fill="#17202D" stroke="#80D8FF" stroke-opacity="0.4"/>
