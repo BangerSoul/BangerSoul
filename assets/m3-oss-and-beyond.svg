@@ -10,17 +10,17 @@
   <rect x="28" y="26" width="562" height="243" rx="24" fill="#1A1826" stroke="#D0BCFF" stroke-opacity="0.28"/>
   <text x="50" y="56" fill="#D0BCFF" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">JAVA REPOS, BACKEND STUDY &amp; TECH CONTENT</text>
 
-  <rect x="48" y="72" width="522" height="46" rx="15" fill="#252034"/>
-  <rect x="60" y="83" width="70" height="24" rx="12" fill="#4F378B"/><text x="95" y="99" fill="#EADDFF" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">JAVA</text>
-  <text x="142" y="99" fill="#FFFFFF" font-size="12" font-weight="700" class="sans">AiVance · Native Capacitor Plugins, Gradle Flavors &amp; RLS</text>
+  <rect x="48" y="72" width="522" height="46" rx="15" fill="#182A24"/>
+  <rect x="60" y="83" width="76" height="24" rx="12" fill="#0A4F38"/><text x="98" y="99" fill="#A7F3D0" font-size="10.2" font-weight="700" text-anchor="middle" class="mono">JAVA 17</text>
+  <text x="148" y="99" fill="#FFFFFF" font-size="11.8" font-weight="700" class="sans">appliance-service-api-java · REST, BigDecimal &amp; SQL</text>
 
-  <rect x="48" y="126" width="522" height="46" rx="15" fill="#1A2533"/>
-  <rect x="60" y="137" width="70" height="24" rx="12" fill="#004D6B"/><text x="95" y="153" fill="#B8E8FC" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">STUDY</text>
-  <text x="142" y="153" fill="#FFFFFF" font-size="12" font-weight="700" class="sans">HRRecordsTerminal Fork · Servlets, JDBC Txns &amp; Audit</text>
+  <rect x="48" y="126" width="522" height="46" rx="15" fill="#252034"/>
+  <rect x="60" y="137" width="76" height="24" rx="12" fill="#4F378B"/><text x="98" y="153" fill="#EADDFF" font-size="10.2" font-weight="700" text-anchor="middle" class="mono">PLUGINS</text>
+  <text x="148" y="153" fill="#FFFFFF" font-size="11.8" font-weight="700" class="sans">AiVance · Native Java, Gradle Flavors &amp; RLS</text>
 
-  <rect x="48" y="180" width="522" height="46" rx="15" fill="#182A24"/>
-  <rect x="60" y="191" width="70" height="24" rx="12" fill="#0A4F38"/><text x="95" y="207" fill="#A7F3D0" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">APPS</text>
-  <text x="142" y="207" fill="#FFFFFF" font-size="12" font-weight="700" class="sans">VyaparVani · JobHunterAI · WhatsApp MTD · Email-Bot</text>
+  <rect x="48" y="180" width="522" height="46" rx="15" fill="#1A2533"/>
+  <rect x="60" y="191" width="76" height="24" rx="12" fill="#004D6B"/><text x="98" y="207" fill="#B8E8FC" font-size="10.2" font-weight="700" text-anchor="middle" class="mono">AUDIT</text>
+  <text x="148" y="207" fill="#FFFFFF" font-size="11.8" font-weight="700" class="sans">HRRecordsTerminal Fork · VyaparVani · Email-Bot</text>
 
   <text x="50" y="251" fill="#F28B82" font-size="12.5" font-weight="700" class="sans">▶  Tech Made Easy India (@BangerSoul)</text>
   <text x="348" y="251" fill="#A9A1B8" font-size="12" class="sans">·  Setup Guides &amp; Tutorials</text>
