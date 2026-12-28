@@ -20,6 +20,10 @@
 
 <br/><br/>
 
+<img src="./assets/m3-github-activity.svg" alt="Verified 2026 GitHub Activity — 570 Contributions, 226 Dec Commits Across 10 Repos, 12/12 Merged Dec PRs, Upstream OSS (@BerriAI, @waydroid, @BasedHardware)" width="100%" />
+
+<br/><br/>
+
 <img src="./assets/m3-oss-and-beyond.svg" alt="Java Repositories, Backend Study and Off-Clock Interests" width="100%" />
 
 </div>
